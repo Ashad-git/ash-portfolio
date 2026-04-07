@@ -18,7 +18,7 @@ export default function Skills() {
         {icon: SiExpress , color: "text-yellow-400", name: "Javascript"},
         {icon: RestIcon , color: "text-blue-400", name:"RestAPI"},
         {icon: FaGithub , color: "text-white", name:"GitHub"},
-        {icon: CanvaIcon , color: "text-violet-500", name:"Tailwind"},
+        {icon: CanvaIcon , color: "text-violet-500", name:"Canva"},
         {icon: FigmaIcon , color: "text-blue-400", name:"Figma"},
     ]
     return (
